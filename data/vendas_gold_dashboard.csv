@@ -1,0 +1,61 @@
+id_venda,quantidade,valor_total,desconto,forma_pagamento,status_pedido,nome_cliente,estado,nome_produto,categoria_produto,data_venda,ano,nome_mes,dia_semana
+1084,3.0,13500.0,0.0,BOLETO,Cancelado,Diego Lima,PR,Notebook Gamer,Eletrônicos,2026-04-01,2026,April,Wednesday
+1094,1.0,4450.0,50.0,BOLETO BANCÁRIO,Desconhecido,Carla Souza,MG,Notebook Gamer,Eletrônicos,2026-05-29,2026,May,Friday
+1054,1.0,4490.0,10.0,BOLETO BANCÁRIO,Concluído,Elena Ramos,RS,Notebook Gamer,Eletrônicos,2026-01-29,2026,January,Thursday
+1091,2.0,8990.0,10.0,CARTÃO DE CRÉDITO,Cancelado,Ana Silva,SP,Notebook Gamer,Eletrônicos,2026-01-08,2026,January,Thursday
+1097,3.0,13500.0,0.0,BOLETO,Desconhecido,Carla Souza,MG,Notebook Gamer,Eletrônicos,2026-05-10,2026,May,Sunday
+1001,2.0,8990.0,10.0,PIX,Concluído,Ana Silva,SP,Notebook Gamer,Eletrônicos,2026-03-12,2026,March,Thursday
+1033,2.0,8990.0,10.0,BOLETO BANCÁRIO,Desconhecido,Carla Souza,MG,Notebook Gamer,Eletrônicos,2026-03-05,2026,March,Thursday
+1096,1.0,4450.0,50.0,BOLETO BANCÁRIO,Desconhecido,Elena Ramos,RS,Notebook Gamer,Eletrônicos,2026-05-25,2026,May,Monday
+1009,1.0,4500.0,0.0,PIX,Desconhecido,Carla Souza,MG,Notebook Gamer,Eletrônicos,2026-03-01,2026,March,Sunday
+1006,1.0,4450.0,50.0,PIX,Em Processamento,Ana Silva,SP,Notebook Gamer,Eletrônicos,2026-04-08,2026,April,Wednesday
+1028,1.0,2500.0,0.0,PIX,Concluído,Elena Ramos,RS,Smartphone 5G,Eletrônicos,2026-01-02,2026,January,Friday
+1063,3.0,7500.0,0.0,CARTÃO DE CRÉDITO,Desconhecido,Carla Souza,MG,Smartphone 5G,Eletrônicos,2026-05-29,2026,May,Friday
+1017,2.0,5000.0,0.0,BOLETO BANCÁRIO,Concluído,Ana Silva,SP,Smartphone 5G,Eletrônicos,2026-06-10,2026,June,Wednesday
+1053,3.0,7490.0,10.0,BOLETO,Desconhecido,Carla Souza,MG,Smartphone 5G,Eletrônicos,2026-06-13,2026,June,Saturday
+1044,3.0,7490.0,10.0,PIX,Desconhecido,Carla Souza,MG,Smartphone 5G,Eletrônicos,2026-06-21,2026,June,Sunday
+1072,3.0,7490.0,10.0,PIX,Cancelado,Ana Silva,SP,Smartphone 5G,Eletrônicos,2026-06-22,2026,June,Monday
+1051,3.0,7500.0,0.0,BOLETO,Em Processamento,Carla Souza,MG,Smartphone 5G,Eletrônicos,2026-06-25,2026,June,Thursday
+1059,1.0,2500.0,0.0,CARTÃO DE CRÉDITO,Desconhecido,Carla Souza,MG,Smartphone 5G,Eletrônicos,2026-06-29,2026,June,Monday
+1027,1.0,2450.0,50.0,CARTÃO DE CRÉDITO,Cancelado,Ana Silva,SP,Smartphone 5G,Eletrônicos,2026-02-27,2026,February,Friday
+1088,3.0,7500.0,0.0,PIX,Cancelado,Diego Lima,PR,Smartphone 5G,Eletrônicos,2026-01-13,2026,January,Tuesday
+1065,1.0,2500.0,0.0,CARTÃO DE CRÉDITO,Cancelado,Elena Ramos,RS,Smartphone 5G,Eletrônicos,2026-03-07,2026,March,Saturday
+1080,3.0,7450.0,50.0,BOLETO BANCÁRIO,Concluído,Carla Souza,MG,Smartphone 5G,Eletrônicos,2026-03-11,2026,March,Wednesday
+1010,3.0,7490.0,10.0,PIX,Concluído,Carla Souza,MG,Smartphone 5G,Eletrônicos,2026-04-05,2026,April,Sunday
+1037,1.0,2500.0,0.0,PIX,Desconhecido,Ana Silva,SP,Smartphone 5G,Eletrônicos,2026-04-08,2026,April,Wednesday
+1061,3.0,7450.0,50.0,CARTÃO DE CRÉDITO,Em Processamento,Ana Silva,SP,Smartphone 5G,Eletrônicos,2026-04-13,2026,April,Monday
+1060,3.0,7450.0,50.0,PIX,Cancelado,Bruno Costa,RJ,Smartphone 5G,Eletrônicos,2026-04-28,2026,April,Tuesday
+1092,1.0,2500.0,0.0,PIX,Desconhecido,Bruno Costa,RJ,Smartphone 5G,Eletrônicos,2026-05-02,2026,May,Saturday
+1011,2.0,4990.0,10.0,BOLETO,Desconhecido,Elena Ramos,RS,Smartphone 5G,Eletrônicos,2026-05-17,2026,May,Sunday
+1100,2.0,2400.0,0.0,PIX,Desconhecido,Elena Ramos,RS,Cadeira Ergonômica,Móveis,2026-03-24,2026,March,Tuesday
+1049,1.0,1190.0,10.0,PIX,Concluído,Elena Ramos,RS,Cadeira Ergonômica,Móveis,2026-06-19,2026,June,Friday
+1008,2.0,2400.0,0.0,CARTÃO DE CRÉDITO,Cancelado,Elena Ramos,RS,Cadeira Ergonômica,Móveis,2026-05-28,2026,May,Thursday
+1045,3.0,3600.0,0.0,CARTÃO DE CRÉDITO,Desconhecido,Bruno Costa,RJ,Cadeira Ergonômica,Móveis,2026-04-28,2026,April,Tuesday
+1056,3.0,3590.0,10.0,PIX,Concluído,Carla Souza,MG,Cadeira Ergonômica,Móveis,2026-01-11,2026,January,Sunday
+1047,2.0,2350.0,50.0,PIX,Cancelado,Bruno Costa,RJ,Cadeira Ergonômica,Móveis,2026-01-18,2026,January,Sunday
+1023,2.0,2400.0,0.0,PIX,Concluído,Ana Silva,SP,Cadeira Ergonômica,Móveis,2026-03-20,2026,March,Friday
+1066,3.0,1050.0,0.0,PIX,Concluído,Carla Souza,MG,Teclado Mecânico,Acessórios,2026-01-18,2026,January,Sunday
+1031,1.0,350.0,0.0,BOLETO,Em Processamento,Diego Lima,PR,Teclado Mecânico,Acessórios,2026-02-18,2026,February,Wednesday
+1032,1.0,350.0,0.0,CARTÃO DE CRÉDITO,Desconhecido,Diego Lima,PR,Teclado Mecânico,Acessórios,2026-04-30,2026,April,Thursday
+1013,1.0,340.0,10.0,BOLETO BANCÁRIO,Em Processamento,Carla Souza,MG,Teclado Mecânico,Acessórios,2026-03-10,2026,March,Tuesday
+1007,1.0,350.0,0.0,CARTÃO DE CRÉDITO,Em Processamento,Ana Silva,SP,Teclado Mecânico,Acessórios,2026-05-18,2026,May,Monday
+1020,3.0,1050.0,0.0,PIX,Concluído,Bruno Costa,RJ,Teclado Mecânico,Acessórios,2026-01-01,2026,January,Thursday
+1034,3.0,1050.0,0.0,PIX,Concluído,Bruno Costa,RJ,Teclado Mecânico,Acessórios,2026-02-16,2026,February,Monday
+1005,3.0,1040.0,10.0,PIX,Em Processamento,Bruno Costa,RJ,Teclado Mecânico,Acessórios,2026-03-29,2026,March,Sunday
+1058,2.0,650.0,50.0,BOLETO,Cancelado,Bruno Costa,RJ,Teclado Mecânico,Acessórios,2026-01-07,2026,January,Wednesday
+1048,3.0,450.0,0.0,BOLETO BANCÁRIO,Concluído,Diego Lima,PR,Mouse Sem Fio,Acessórios,2026-06-30,2026,June,Tuesday
+1041,2.0,300.0,0.0,BOLETO BANCÁRIO,Concluído,Ana Silva,SP,Mouse Sem Fio,Acessórios,2026-01-21,2026,January,Wednesday
+1046,1.0,150.0,0.0,PIX,Em Processamento,Elena Ramos,RS,Mouse Sem Fio,Acessórios,2026-01-26,2026,January,Monday
+1035,1.0,150.0,0.0,CARTÃO DE CRÉDITO,Concluído,Diego Lima,PR,Mouse Sem Fio,Acessórios,2026-01-26,2026,January,Monday
+1050,3.0,400.0,50.0,BOLETO BANCÁRIO,Cancelado,Ana Silva,SP,Mouse Sem Fio,Acessórios,2026-02-09,2026,February,Monday
+1012,3.0,450.0,0.0,PIX,Concluído,Carla Souza,MG,Mouse Sem Fio,Acessórios,2026-02-26,2026,February,Thursday
+1076,1.0,150.0,0.0,PIX,Desconhecido,Ana Silva,SP,Mouse Sem Fio,Acessórios,2026-03-05,2026,March,Thursday
+1019,3.0,450.0,0.0,PIX,Desconhecido,Ana Silva,SP,Mouse Sem Fio,Acessórios,2026-03-10,2026,March,Tuesday
+1071,2.0,300.0,0.0,PIX,Em Processamento,Bruno Costa,RJ,Mouse Sem Fio,Acessórios,2026-05-02,2026,May,Saturday
+1079,2.0,250.0,50.0,BOLETO,Concluído,Carla Souza,MG,Mouse Sem Fio,Acessórios,2026-05-05,2026,May,Tuesday
+1055,2.0,300.0,0.0,PIX,Concluído,Carla Souza,MG,Mouse Sem Fio,Acessórios,2026-05-22,2026,May,Friday
+1087,1.0,150.0,0.0,BOLETO,Cancelado,Diego Lima,PR,Mouse Sem Fio,Acessórios,2026-05-25,2026,May,Monday
+1077,3.0,450.0,0.0,BOLETO BANCÁRIO,Desconhecido,Elena Ramos,RS,Mouse Sem Fio,Acessórios,2026-06-02,2026,June,Tuesday
+1021,2.0,290.0,10.0,PIX,Cancelado,Carla Souza,MG,Mouse Sem Fio,Acessórios,2026-06-05,2026,June,Friday
+1070,3.0,450.0,0.0,BOLETO,Desconhecido,Elena Ramos,RS,Mouse Sem Fio,Acessórios,2026-06-17,2026,June,Wednesday
+1069,3.0,400.0,50.0,PIX,Desconhecido,Diego Lima,PR,Mouse Sem Fio,Acessórios,2026-01-01,2026,January,Thursday
